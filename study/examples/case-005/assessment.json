@@ -1,0 +1,113 @@
+{
+  "case_id": "case-005",
+  "run_id": "case-005-officer-19d5199afe",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "approve",
+  "officer_review_required": true,
+  "document_count": 11,
+  "fact_count": 28,
+  "issues": [
+    {
+      "question": "Principle, commencement and approved drawings",
+      "policy_keys": [
+        "L01",
+        "L41",
+        "L42",
+        "N04",
+        "N12"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Policy 9(A) and (D): internal facilities and two-way noise",
+      "policy_keys": [
+        "L09",
+        "L44",
+        "L54",
+        "N15",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Policy 9(C): whole-house accommodation for five",
+      "policy_keys": [
+        "L09",
+        "L44",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Policy 9(B): waste and cycle storage",
+      "policy_keys": [
+        "L09",
+        "L13",
+        "L16",
+        "L44",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Policy 9(B): zero on-site parking departure",
+      "policy_keys": [
+        "L09",
+        "L01",
+        "L13",
+        "L17",
+        "N09"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Policy 9(E): pre-issue concentration check",
+      "policy_keys": [
+        "L09",
+        "N04"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Flood safety and drainage",
+      "policy_keys": [
+        "L09",
+        "L56",
+        "L57",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Crime prevention and safe layout",
+      "policy_keys": [
+        "L47",
+        "N12",
+        "N04"
+      ],
+      "resolution": "resolved"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 14,
+    "seconds": 332.00208711624146,
+    "cost_usd": 0.7998135000000001,
+    "input_tokens": 1380415,
+    "cached_tokens": 1189780
+  },
+  "evaluation": {
+    "has_reference": true,
+    "expected_decision": "approve",
+    "decision_match": 1,
+    "expected_reason_count": 5,
+    "generated_reason_count": 8,
+    "expected_condition_count": 3,
+    "generated_condition_count": 6,
+    "semantic_alignment_status": "not_run",
+    "reasons_f1": null,
+    "conditions_f1": null,
+    "reference_used_only_after_generation": true
+  }
+}

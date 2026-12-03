@@ -1,0 +1,105 @@
+{
+  "case_id": "case-008",
+  "run_id": "case-008-officer-f5e4ccd4f4",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "refuse",
+  "officer_review_required": true,
+  "document_count": 9,
+  "fact_count": 25,
+  "issues": [
+    {
+      "question": "What is the scheme and is one additional home acceptable in principle here?",
+      "policy_keys": [
+        "L01",
+        "L07",
+        "N05",
+        "N02",
+        "N04"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Would the building and crossover preserve Bessacarr Conservation Area and its garden character?",
+      "policy_keys": [
+        "L32",
+        "L34",
+        "L35",
+        "L37",
+        "L41",
+        "L42",
+        "L44",
+        "N12",
+        "N16",
+        "N04"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Can relative mass, levels and window placement protect adjoining living conditions?",
+      "policy_keys": [
+        "L44",
+        "N12",
+        "N04"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Can the dwelling provide acceptable internal living conditions?",
+      "policy_keys": [
+        "L44",
+        "L45"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Can parking and sustainable access be provided without a separate highways objection?",
+      "policy_keys": [
+        "L13",
+        "L16",
+        "L44",
+        "N09"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Is there a separate biodiversity or landscape obstacle?",
+      "policy_keys": [
+        "L26",
+        "L29",
+        "L30",
+        "L32",
+        "L48",
+        "N15"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Is there a feasible drainage route, and do national flood location tests apply?",
+      "policy_keys": [
+        "L56",
+        "L57",
+        "N14",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Is reported boundary slippage a separate impediment?",
+      "policy_keys": [
+        "L55",
+        "N15"
+      ],
+      "resolution": "unresolved_non_decisive"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 14,
+    "seconds": 237.09721112251282,
+    "cost_usd": 0.6270220000000001,
+    "input_tokens": 1190056,
+    "cached_tokens": 1027740
+  },
+  "evaluation": null
+}

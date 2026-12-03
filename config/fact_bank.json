@@ -1,0 +1,160 @@
+{
+  "version": "planning-facts-v1",
+  "definitions": [
+    {
+      "key": "application_type",
+      "type": "text",
+      "scope": "application",
+      "purpose": "Full, outline, householder, prior approval; do not infer missing commencement status."
+    },
+    {
+      "key": "works_started",
+      "type": "boolean",
+      "scope": "proposal",
+      "purpose": "Actual commencement or retrospective status; unknown is distinct from false."
+    },
+    {
+      "key": "existing_use",
+      "type": "text",
+      "scope": "building/unit",
+      "purpose": "Distinguish lawful use, applicant claim and historical use."
+    },
+    {
+      "key": "proposed_use",
+      "type": "text",
+      "scope": "building/unit",
+      "purpose": "Record actual activity and regulatory class separately when they differ."
+    },
+    {
+      "key": "proposed_works",
+      "type": "text",
+      "scope": "proposal component",
+      "purpose": "Change of use, extension, replacement, external alterations and operational details."
+    },
+    {
+      "key": "occupant_count",
+      "type": "integer",
+      "unit_aliases": ["person", "persons", "people", "occupants", "residents", "persons per flat"],
+      "scope": "unit and proposal revision",
+      "purpose": "Number of persons; not interchangeable with bedrooms or households."
+    },
+    {
+      "key": "communal_facilities",
+      "type": "text",
+      "scope": "whole HMO or shared dwelling and proposal revision",
+      "purpose": "Specified shared cooking, dining, washing and living facilities and their capacity; distinguish a promise of enhancement from submitted layouts and private facilities."
+    },
+    {
+      "key": "bedroom_count",
+      "type": "integer",
+      "unit_aliases": ["bedroom", "bedrooms", "bedroom per flat", "bedrooms per flat"],
+      "scope": "unit and proposal revision",
+      "purpose": "Number of bedrooms shown in current proposals."
+    },
+    {
+      "key": "unit_count",
+      "type": "integer",
+      "unit_aliases": ["units", "dwellings", "flats"],
+      "scope": "site and proposal revision",
+      "purpose": "Existing/proposed homes and net changes; retain contradictory form answers."
+    },
+    {
+      "key": "site_area",
+      "type": "number",
+      "unit": "ha",
+      "scope": "application boundary",
+      "purpose": "Keep site area separate from footprint and floor area."
+    },
+    {
+      "key": "floor_area",
+      "type": "number",
+      "unit": "m2",
+      "unit_aliases": ["m²", "sq m", "sqm"],
+      "scope": "building/flat/floor/room",
+      "purpose": "State gross/net/usable basis and applicable headroom; use written dimensions."
+    },
+    {
+      "key": "heritage_context",
+      "type": "text",
+      "scope": "asset and setting",
+      "purpose": "Conservation areas, listed/undesignated assets, significance, dates and affected setting."
+    },
+    {
+      "key": "flood_evidence",
+      "type": "text",
+      "scope": "site/building/access and scenario",
+      "purpose": "Distinguish zone, flood source, current/future risk, no-data and vulnerability."
+    },
+    {
+      "key": "access_parking",
+      "type": "text",
+      "scope": "site and transport mode",
+      "purpose": "Access routes, visibility, turning, parking numbers, sustainable-location evidence."
+    },
+    {
+      "key": "waste_cycle_storage",
+      "type": "text",
+      "scope": "unit and route",
+      "purpose": "Capacity, accessible route, ownership, collection and management; preserve drawings."
+    },
+    {
+      "key": "amenity_evidence",
+      "type": "text",
+      "scope": "occupier/neighbour and affected room",
+      "purpose": "Daylight, outlook, privacy, headroom and overbearing effects; separate observations from adequacy judgments."
+    },
+    {
+      "key": "noise_emissions",
+      "type": "text",
+      "scope": "source/receptor/pathway",
+      "purpose": "Noise/odour/air/light evidence, specialist assessments, mitigation and ventilation interactions."
+    },
+    {
+      "key": "drainage_evidence",
+      "type": "text",
+      "scope": "site/outfall",
+      "purpose": "Discharge hierarchy, infiltration tests, flow, consent, maintenance and revised design."
+    },
+    {
+      "key": "ecology_trees",
+      "type": "text",
+      "scope": "habitat/species/tree",
+      "purpose": "Surveys, undesignated features, TPO/RPA, effects, exemptions and mitigation."
+    },
+    {
+      "key": "contamination_history",
+      "type": "text",
+      "scope": "site and neighbouring land",
+      "purpose": "Suspected contamination, history/geology, receptors and assessment stages."
+    },
+    {
+      "key": "community_economic_context",
+      "type": "text",
+      "scope": "whole facility/site",
+      "purpose": "Last use, facility loss, alternatives, viability, operational dependencies and public benefits."
+    },
+    {
+      "key": "consultation_position",
+      "type": "text",
+      "scope": "consultee and issue",
+      "purpose": "Preserve author, scope, qualifications, date/reply context and unresolved objections."
+    },
+    {
+      "key": "proposal_revision",
+      "type": "text",
+      "scope": "document/issue",
+      "purpose": "Explicit amendments and partial supersession; do not sort authority by filename."
+    },
+    {
+      "key": "whole_property_accommodation",
+      "type": "text",
+      "scope": "whole proposed HMO/property",
+      "purpose": "Documented whole-property layout and accommodation/living space for intended residents. Record observations and dimensions, not a compliance opinion. Private-room, link or bedroom area alone is not a whole-property account."
+    },
+    {"key": "proposal.residential", "type": "boolean", "scope": "proposal", "purpose": "Source-backed whole-proposal/site routing predicate; absence remains unknown"},
+    {"key": "proposal.non_residential", "type": "boolean", "scope": "proposal", "purpose": "Use subject and basis whole proposal and scenario proposed. Record true if the proposal includes any non-residential development or change of use, including a new component in mixed use. A retained use outside the works or an ancillary domestic garage does not establish that component. Cite the originals establishing the full proposed scope before recording false. Absence remains unknown."},
+    {"key": "site.residential_policy_area", "type": "boolean", "scope": "site", "purpose": "Use subject site, scenario unspecified and basis adopted_policies_map only for an observation from a verified designation source for this case. The source must explicitly identify the site's position relative to the Residential Policy Area. Applicant accounts, other designations and postcode flags leave map scope open."},
+    {"key": "site.countryside_policy_area", "type": "boolean", "scope": "site", "purpose": "Source-backed whole-proposal/site routing predicate; absence remains unknown"}
+  ],
+  "extension_rule": "Record additional cited observations with a descriptive key when needed; the dictionary is not a closed-world list. Do not silently change a definition's meaning."
+}

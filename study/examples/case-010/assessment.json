@@ -1,0 +1,106 @@
+{
+  "case_id": "case-010",
+  "run_id": "case-010-officer-5219614314",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "refuse",
+  "officer_review_required": true,
+  "document_count": 7,
+  "fact_count": 26,
+  "issues": [
+    {
+      "question": "Is the residential conversion acceptable in principle and what housing benefit does it deliver?",
+      "policy_keys": [
+        "L01",
+        "L07",
+        "N05",
+        "N11"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Do the flats offer adequate space and living conditions for their intended occupants?",
+      "policy_keys": [
+        "L45",
+        "L44",
+        "N12",
+        "G01",
+        "N04"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Does the rear addition fit the terrace and protect neighbours?",
+      "policy_keys": [
+        "L41",
+        "L42",
+        "L44",
+        "N12"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Is the absence of off-street parking acceptable?",
+      "policy_keys": [
+        "L13",
+        "L44",
+        "N09"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Can occupants use secure cycle and waste facilities without obstructing access?",
+      "policy_keys": [
+        "L13",
+        "L16",
+        "L44",
+        "N04"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Is the flood location acceptable and can both flats be safe for their lifetime?",
+      "policy_keys": [
+        "L57",
+        "L44",
+        "N14",
+        "G11",
+        "N04"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Are foul and surface drainage arrangements credible?",
+      "policy_keys": [
+        "L56",
+        "N14",
+        "N04"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Is the biodiversity exemption justified?",
+      "policy_keys": [
+        "L29"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Does the evidence justify permission notwithstanding the unresolved findings?",
+      "policy_keys": [
+        "N02",
+        "N04"
+      ],
+      "resolution": "resolved"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 11,
+    "seconds": 166.85347294807434,
+    "cost_usd": 0.5271455,
+    "input_tokens": 967021,
+    "cached_tokens": 820960
+  },
+  "evaluation": null
+}

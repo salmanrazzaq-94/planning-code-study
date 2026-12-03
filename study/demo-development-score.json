@@ -1,0 +1,183 @@
+{
+  "provider_requests": 0,
+  "reference_matches": 3,
+  "reference_comparisons": 5,
+  "runs": [
+    {
+      "case_id": "case-001",
+      "run_id": "case-001-officer-e22563c0f8",
+      "decision": "refuse",
+      "reason_count": 5,
+      "condition_count": 0,
+      "recorded_metrics": {
+        "llm_calls": 8,
+        "cost_usd": 0.5960661,
+        "input_tokens": 633037,
+        "output_tokens": 14718,
+        "seconds": 228.34262776374817
+      },
+      "comparison": {
+        "has_reference": true,
+        "expected_decision": "refuse",
+        "decision_match": 1,
+        "expected_reason_count": 9,
+        "generated_reason_count": 5,
+        "expected_condition_count": 0,
+        "generated_condition_count": 0,
+        "semantic_alignment_status": "not_run",
+        "reasons_f1": null,
+        "conditions_f1": null
+      },
+      "ledger": {
+        "documents_reviewed": 15,
+        "observations": {
+          "reported": 6,
+          "unknown": 2,
+          "disputed": 4,
+          "observed": 10,
+          "derived": 1
+        }
+      }
+    },
+    {
+      "case_id": "case-002",
+      "run_id": "case-002-officer-e6c39de037",
+      "decision": "refuse",
+      "reason_count": 2,
+      "condition_count": 0,
+      "recorded_metrics": {
+        "llm_calls": 11,
+        "cost_usd": 0.5354905000000001,
+        "input_tokens": 699439,
+        "output_tokens": 14005,
+        "seconds": 238.98129773139954
+      },
+      "comparison": {
+        "has_reference": true,
+        "expected_decision": "approve",
+        "decision_match": 0,
+        "expected_reason_count": 8,
+        "generated_reason_count": 2,
+        "expected_condition_count": 14,
+        "generated_condition_count": 0,
+        "semantic_alignment_status": "not_run",
+        "reasons_f1": null,
+        "conditions_f1": null
+      },
+      "ledger": {
+        "documents_reviewed": 17,
+        "observations": {
+          "observed": 6,
+          "reported": 9,
+          "disputed": 1,
+          "unknown": 1
+        }
+      }
+    },
+    {
+      "case_id": "case-003",
+      "run_id": "case-003-officer-e43a9875d2",
+      "decision": "approve",
+      "reason_count": 7,
+      "condition_count": 7,
+      "recorded_metrics": {
+        "llm_calls": 10,
+        "cost_usd": 0.49119409999999997,
+        "input_tokens": 733325,
+        "output_tokens": 7907,
+        "seconds": 134.21497416496277
+      },
+      "comparison": {
+        "has_reference": true,
+        "expected_decision": "approve",
+        "decision_match": 1,
+        "expected_reason_count": 5,
+        "generated_reason_count": 7,
+        "expected_condition_count": 2,
+        "generated_condition_count": 7,
+        "semantic_alignment_status": "not_run",
+        "reasons_f1": null,
+        "conditions_f1": null
+      },
+      "ledger": {
+        "documents_reviewed": 7,
+        "observations": {
+          "derived": 2,
+          "reported": 11,
+          "observed": 5,
+          "disputed": 3
+        }
+      }
+    },
+    {
+      "case_id": "case-004",
+      "run_id": "case-004-officer-aa6bb62be6",
+      "decision": "refuse",
+      "reason_count": 3,
+      "condition_count": 0,
+      "recorded_metrics": {
+        "llm_calls": 13,
+        "cost_usd": 0.6058384000000001,
+        "input_tokens": 1022850,
+        "output_tokens": 14691,
+        "seconds": 230.4040491580963
+      },
+      "comparison": {
+        "has_reference": true,
+        "expected_decision": "approve",
+        "decision_match": 0,
+        "expected_reason_count": 5,
+        "generated_reason_count": 3,
+        "expected_condition_count": 7,
+        "generated_condition_count": 0,
+        "semantic_alignment_status": "not_run",
+        "reasons_f1": null,
+        "conditions_f1": null
+      },
+      "ledger": {
+        "documents_reviewed": 11,
+        "observations": {
+          "reported": 12,
+          "observed": 5,
+          "disputed": 3,
+          "unknown": 2
+        }
+      }
+    },
+    {
+      "case_id": "case-005",
+      "run_id": "case-005-officer-19d5199afe",
+      "decision": "approve",
+      "reason_count": 8,
+      "condition_count": 6,
+      "recorded_metrics": {
+        "llm_calls": 14,
+        "cost_usd": 0.7998135000000001,
+        "input_tokens": 1380415,
+        "output_tokens": 22473,
+        "seconds": 332.00208711624146
+      },
+      "comparison": {
+        "has_reference": true,
+        "expected_decision": "approve",
+        "decision_match": 1,
+        "expected_reason_count": 5,
+        "generated_reason_count": 8,
+        "expected_condition_count": 3,
+        "generated_condition_count": 6,
+        "semantic_alignment_status": "not_run",
+        "reasons_f1": null,
+        "conditions_f1": null
+      },
+      "ledger": {
+        "documents_reviewed": 11,
+        "observations": {
+          "reported": 11,
+          "observed": 14,
+          "unknown": 2,
+          "derived": 1
+        }
+      }
+    }
+  ]
+}

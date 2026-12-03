@@ -1,0 +1,110 @@
+{
+  "case_id": "case-009",
+  "run_id": "case-009-officer-2036b25308",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "refuse",
+  "officer_review_required": true,
+  "document_count": 5,
+  "fact_count": 24,
+  "issues": [
+    {
+      "question": "Suitable internal standards and communal facilities under Policy 9(A)?",
+      "policy_keys": [
+        "L09",
+        "L44",
+        "N12",
+        "N04"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Adequate whole-property accommodation for intended residents under Policy 9(C)?",
+      "policy_keys": [
+        "L09",
+        "L44",
+        "L45",
+        "N04"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Principle of use and HMO concentration",
+      "policy_keys": [
+        "L01",
+        "L09"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Character, neighbour amenity and noise",
+      "policy_keys": [
+        "L09",
+        "L41",
+        "L42",
+        "L44",
+        "L54",
+        "N12"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Parking, secure cycle storage and refuse/recycling",
+      "policy_keys": [
+        "L09",
+        "L13",
+        "L16",
+        "L44",
+        "N09"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Flood risk to the converted accommodation, link and access",
+      "policy_keys": [
+        "L09",
+        "L57",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Drainage",
+      "policy_keys": [
+        "L56",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Ecology, trees, landscape and biodiversity net gain",
+      "policy_keys": [
+        "L26",
+        "L29",
+        "L30",
+        "L32",
+        "L48",
+        "N15"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Heritage screening",
+      "policy_keys": [
+        "L34",
+        "L35",
+        "N16"
+      ],
+      "resolution": "unresolved_non_decisive"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 9,
+    "seconds": 195.56747913360596,
+    "cost_usd": 0.4442872,
+    "input_tokens": 533470,
+    "cached_tokens": 417667
+  },
+  "evaluation": null
+}

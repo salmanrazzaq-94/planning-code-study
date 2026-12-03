@@ -1,0 +1,40 @@
+{
+  "version": "source-evidence-bindings-v1",
+  "purpose": "Source-checked attention/evidence obligations, not automatic compliance findings or refusal rules. Original clauses remain authoritative. No historical criteria audit approval transferred.",
+  "policies": [
+    {
+      "policy_key": "L09",
+      "source_sha": "6a6de3b903d645a231d9873ccbbaa8ff5c5c9d56ded127f28cd678da6ece6aff",
+      "requirements": {
+        "A": {
+          "question": "the internal standards of the property are suitable for multiple occupation, including bedrooms\n         with good soundproofing, privacy, outlook, light, ventilation and have good communal facilities\n          for washing, preparation and consumption of food;",
+          "fact_keys": [
+            "occupant_count",
+            "communal_facilities"
+          ],
+          "citations": [
+            {
+              "source_id": "e81935fa538e8d616285:p67",
+              "quote": "A)      the internal standards of the property are suitable for multiple occupation, including bedrooms\n         with good soundproofing, privacy, outlook, light, ventilation and have good communal facilities\n          for washing, preparation and consumption of food;",
+              "visual": false
+            }
+          ]
+        },
+        "C": {
+          "question": "the overall size of the dwelling is sufficient to provide proper and adequate accommodation and\n          living space for the number of residents intended to be accommodated;",
+          "fact_keys": [
+            "occupant_count",
+            "whole_property_accommodation"
+          ],
+          "citations": [
+            {
+              "source_id": "e81935fa538e8d616285:p67",
+              "quote": "C)      the overall size of the dwelling is sufficient to provide proper and adequate accommodation and\n          living space for the number of residents intended to be accommodated;",
+              "visual": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

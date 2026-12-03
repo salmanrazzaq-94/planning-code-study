@@ -1,0 +1,124 @@
+{
+  "case_id": "case-004",
+  "run_id": "case-004-officer-aa6bb62be6",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "refuse",
+  "officer_review_required": true,
+  "document_count": 11,
+  "fact_count": 22,
+  "issues": [
+    {
+      "question": "Is the Sequential Test exempt or satisfied?",
+      "policy_keys": [
+        "L57",
+        "N14"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Can building-level flood protection be secured?",
+      "policy_keys": [
+        "L57",
+        "N14",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Can residual access/escape and off-site flood risk be managed for the actual use?",
+      "policy_keys": [
+        "L57",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Does the operative layout provide safe access and turning?",
+      "policy_keys": [
+        "L13",
+        "L25",
+        "L42",
+        "N09"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Are the use and scale supported on the countryside evidence?",
+      "policy_keys": [
+        "L25",
+        "N06"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Are form, landscape and neighbour effects acceptable?",
+      "policy_keys": [
+        "L25",
+        "L41",
+        "L42",
+        "L46",
+        "L54",
+        "N12",
+        "N15"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Is drainage feasible for the whole scheme?",
+      "policy_keys": [
+        "L56",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Do contamination or construction effects weigh against permission?",
+      "policy_keys": [
+        "L54",
+        "L55",
+        "N15",
+        "N04"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "What is established on habitat, trees and BNG?",
+      "policy_keys": [
+        "L29",
+        "L30",
+        "L32",
+        "N15"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Officer check: confirm countryside and settlement mapping.",
+      "policy_keys": [
+        "L01"
+      ],
+      "resolution": "unresolved_non_decisive"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 13,
+    "seconds": 230.4040491580963,
+    "cost_usd": 0.6058384000000001,
+    "input_tokens": 1022850,
+    "cached_tokens": 866324
+  },
+  "evaluation": {
+    "has_reference": true,
+    "expected_decision": "approve",
+    "decision_match": 0,
+    "expected_reason_count": 5,
+    "generated_reason_count": 3,
+    "expected_condition_count": 7,
+    "generated_condition_count": 0,
+    "semantic_alignment_status": "not_run",
+    "reasons_f1": null,
+    "conditions_f1": null,
+    "reference_used_only_after_generation": true
+  }
+}

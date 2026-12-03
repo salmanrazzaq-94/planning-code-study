@@ -1,0 +1,37 @@
+{
+  "version": "reviewed-legal-originals-v1",
+  "sources": [
+    {
+      "path": "artifacts/external_source_reviews/section-72.xml",
+      "sha256": "8058b1ea6db3c6c91d7c3c8cf4ead8c2d5569893be1c7564255febec80123907",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990 section 72",
+      "role": "legal_framework",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/72",
+      "retrieved_on": "2026-11-19",
+      "topics": [
+        "heritage"
+      ]
+    },
+    {
+      "path": "artifacts/external_source_reviews/ndss-2015-2016.pdf",
+      "sha256": "c6daff785d1e859433149b1cfa6ab4cbfb4178f88e71aa7cd1d568c875482741",
+      "title": "Technical housing standards - Nationally Described Space Standard, March2015 with May2016 notes",
+      "role": "guidance",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/524531/160519_Nationally_Described_Space_Standard____Final_Web_version.pdf",
+      "retrieved_on": "2026-11-20",
+      "incorporated_by": [
+        "L45"
+      ],
+      "incorporation_citations": [
+        {
+          "source_id": "e81935fa538e8d616285:p145",
+          "quote": "all new housing should meet the Nationally Described Space Standard",
+          "visual": false
+        }
+      ],
+      "visual_pages": [
+        5
+      ]
+    }
+  ]
+}

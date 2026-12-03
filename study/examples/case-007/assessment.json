@@ -1,0 +1,101 @@
+{
+  "case_id": "case-007",
+  "run_id": "case-007-officer-6ed90fe078",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "refuse",
+  "officer_review_required": true,
+  "document_count": 4,
+  "fact_count": 22,
+  "issues": [
+    {
+      "question": "Does a new takeaway satisfy the ward-prevalence requirement and healthy-food environment policies?",
+      "policy_keys": [
+        "L24",
+        "L50",
+        "N08"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "What is the mapped centre status and what does it imply for sequential location and centre vitality?",
+      "policy_keys": [
+        "L24",
+        "L22",
+        "L23",
+        "N07"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Does the location trigger the separate controls for proximity to places used by children and young people?",
+      "policy_keys": [
+        "L24",
+        "N08"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Can cooking odours, plant and late-evening activity, trade waste and litter be managed on this scheme?",
+      "policy_keys": [
+        "L24",
+        "L54",
+        "L46",
+        "N15",
+        "N04"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Is there an unacceptable highway effect or a material parking and cycle provision concern?",
+      "policy_keys": [
+        "L13",
+        "L16",
+        "L24",
+        "N09"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Would the physical alterations harm the host building or street scene?",
+      "policy_keys": [
+        "L41",
+        "L42",
+        "L46",
+        "L49",
+        "N12"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Does the conversion raise a decisive flood, drainage or habitat issue?",
+      "policy_keys": [
+        "L56",
+        "L57",
+        "N14",
+        "L29",
+        "N15"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Do material considerations justify permission despite the plan conflict?",
+      "policy_keys": [
+        "L24",
+        "L50",
+        "N02",
+        "N04"
+      ],
+      "resolution": "resolved"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 9,
+    "seconds": 126.16362595558167,
+    "cost_usd": 0.36930270000000004,
+    "input_tokens": 462865,
+    "cached_tokens": 354672
+  },
+  "evaluation": null
+}

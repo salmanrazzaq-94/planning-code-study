@@ -1,0 +1,13 @@
+{
+  "paid_calls": 0,
+  "catalogue_input": "shipped_seed",
+  "corpus": {
+    "documents": 23,
+    "pages": 2546,
+    "low_text_pages": 60,
+    "supplemental_documents": 2
+  },
+  "canonical_policies": 111,
+  "draft_review_links": 0,
+  "case_knowledge_mode": "cold_originals"
+}

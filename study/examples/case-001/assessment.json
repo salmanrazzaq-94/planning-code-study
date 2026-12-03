@@ -1,0 +1,126 @@
+{
+  "case_id": "case-001",
+  "run_id": "case-001-officer-e22563c0f8",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "refuse",
+  "officer_review_required": true,
+  "document_count": 15,
+  "fact_count": 23,
+  "issues": [
+    {
+      "question": "Is the conversion acceptable in principle?",
+      "policy_keys": [
+        "L01",
+        "L07",
+        "L23",
+        "L67",
+        "N05",
+        "N11"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "What is the effect of the operative frontage on heritage significance?",
+      "policy_keys": [
+        "L34",
+        "L35",
+        "L37",
+        "L41",
+        "N16"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Can domestic refuse and recycling be stored and collected adequately?",
+      "policy_keys": [
+        "L23",
+        "L42",
+        "L44",
+        "N04",
+        "N12"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Would the attic bedroom provide acceptable daylight, outlook and ventilation?",
+      "policy_keys": [
+        "L23",
+        "L44",
+        "L54",
+        "N04",
+        "N12"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Can noise be mitigated without restricting existing businesses?",
+      "policy_keys": [
+        "L54",
+        "L23",
+        "N15",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Is internal space suitable and are neighbour impacts acceptable?",
+      "policy_keys": [
+        "L44",
+        "L45",
+        "N12"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Are access, car parking and cycles acceptable?",
+      "policy_keys": [
+        "L13",
+        "L16",
+        "L44",
+        "N09"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "What flood and drainage controls matter?",
+      "policy_keys": [
+        "L44",
+        "L56",
+        "L57",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Do benefits or conditions outweigh the conflicts?",
+      "policy_keys": [
+        "N02",
+        "N04",
+        "N15"
+      ],
+      "resolution": "resolved"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 8,
+    "seconds": 228.34262776374817,
+    "cost_usd": 0.5960661,
+    "input_tokens": 633037,
+    "cached_tokens": 467501
+  },
+  "evaluation": {
+    "has_reference": true,
+    "expected_decision": "refuse",
+    "decision_match": 1,
+    "expected_reason_count": 9,
+    "generated_reason_count": 5,
+    "expected_condition_count": 0,
+    "generated_condition_count": 0,
+    "semantic_alignment_status": "not_run",
+    "reasons_f1": null,
+    "conditions_f1": null,
+    "reference_used_only_after_generation": true
+  }
+}

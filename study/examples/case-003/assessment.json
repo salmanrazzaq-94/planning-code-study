@@ -1,0 +1,100 @@
+{
+  "case_id": "case-003",
+  "run_id": "case-003-officer-e43a9875d2",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "approve",
+  "officer_review_required": true,
+  "document_count": 7,
+  "fact_count": 21,
+  "issues": [
+    {
+      "question": "What is the permitted scope and approved layout?",
+      "policy_keys": [
+        "N04",
+        "N12"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Does the community benefit justify the housing loss?",
+      "policy_keys": [
+        "L01",
+        "L51",
+        "N08",
+        "N05",
+        "N04"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Can the operational effects on neighbours be kept acceptable?",
+      "policy_keys": [
+        "L46",
+        "L54",
+        "N15",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Is the facility inclusive despite stair-only access upstairs?",
+      "policy_keys": [
+        "L42",
+        "L46",
+        "N12",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Can the existing access and shared parking absorb the additional activity?",
+      "policy_keys": [
+        "L13",
+        "L16",
+        "N09",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Is the flood location test triggered, and is the change safe in principle?",
+      "policy_keys": [
+        "L57",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Will drainage and refuse arrangements work without creating a new problem?",
+      "policy_keys": [
+        "L56",
+        "L42",
+        "L46",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 10,
+    "seconds": 134.21497416496277,
+    "cost_usd": 0.49119409999999997,
+    "input_tokens": 733325,
+    "cached_tokens": 586066
+  },
+  "evaluation": {
+    "has_reference": true,
+    "expected_decision": "approve",
+    "decision_match": 1,
+    "expected_reason_count": 5,
+    "generated_reason_count": 7,
+    "expected_condition_count": 2,
+    "generated_condition_count": 7,
+    "semantic_alignment_status": "not_run",
+    "reasons_f1": null,
+    "conditions_f1": null,
+    "reference_used_only_after_generation": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "case-003",
+  "paid_calls": 0,
+  "model": "openai/gpt-6.2-sol",
+  "canonical_policy_records": 111,
+  "reviewed_dispositions": {
+    "G01": "R",
+    "G02": "R",
+    "G03": "R",
+    "G04": "R",
+    "G05": "R",
+    "G06": "R",
+    "G07": "R",
+    "G08": "R",
+    "G09": "R",
+    "G10": "R",
+    "G11": "R",
+    "G12": "R",
+    "G13": "R",
+    "G14": "R",
+    "G15": "R",
+    "G16": "R",
+    "G17": "R",
+    "G18": "R",
+    "G19": "R",
+    "G20": "R",
+    "G21": "R",
+    "L02": "R",
+    "N03": "R"
+  },
+  "selection_requires_model_review": true,
+  "missing_document_distillations": [
+    "e53b1d5006dd30d7f158",
+    "c6132b7c6018e8f5b33a",
+    "7a4dad5f312642e4df13",
+    "e543f520542662e46d75",
+    "8e0d80f7c287356e21a7",
+    "86beb436209c7b3cc231",
+    "6dcbc1be5260b094c06a"
+  ],
+  "case_knowledge_mode": "cold_originals",
+  "case_limits": {
+    "budget_usd": 5.0,
+    "timeout_seconds": 600
+  },
+  "payload_sizes_bytes": {
+    "case_ledger": 893,
+    "policy_inventory": 27022,
+    "all_operative_policy_text": 415616,
+    "original_case_text": 42793
+  },
+  "note": "Offline readiness, not accuracy, complete wire sizing, cost or speed evidence."
+}

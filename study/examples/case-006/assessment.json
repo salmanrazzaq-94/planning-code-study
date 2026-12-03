@@ -1,0 +1,76 @@
+{
+  "case_id": "case-006",
+  "run_id": "case-006-officer-5b46a069e7",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "approve",
+  "officer_review_required": true,
+  "document_count": 8,
+  "fact_count": 14,
+  "issues": [
+    {
+      "question": "Is a gate at the existing dwelling acceptable in principle?",
+      "policy_keys": [
+        "L01",
+        "N04"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Does the frontage treatment respect local character and protect living conditions, and how is the design secured?",
+      "policy_keys": [
+        "L41",
+        "L42",
+        "L44",
+        "N12",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Will the sliding gate preserve safe access and pedestrian movement?",
+      "policy_keys": [
+        "L13",
+        "L17",
+        "L42",
+        "N09"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "What does the flood flag require before issue?",
+      "policy_keys": [
+        "L57",
+        "N14",
+        "N04"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Does the proposal create new drainage demand or a utility conflict?",
+      "policy_keys": [
+        "L56",
+        "L21",
+        "N14",
+        "N04"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "What commencement limit should accompany a prospective grant?",
+      "policy_keys": [
+        "N04"
+      ],
+      "resolution": "conditionable"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 8,
+    "seconds": 86.65117883682251,
+    "cost_usd": 0.38538000000000006,
+    "input_tokens": 481992,
+    "cached_tokens": 357690
+  },
+  "evaluation": null
+}

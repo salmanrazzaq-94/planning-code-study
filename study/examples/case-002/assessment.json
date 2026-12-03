@@ -1,0 +1,120 @@
+{
+  "case_id": "case-002",
+  "run_id": "case-002-officer-e6c39de037",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "case_knowledge_mode": "cold_originals",
+  "decision": "refuse",
+  "officer_review_required": true,
+  "document_count": 17,
+  "fact_count": 17,
+  "issues": [
+    {
+      "question": "Can the layout and construction protect the retained trees?",
+      "policy_keys": [
+        "L32",
+        "L26",
+        "L48",
+        "N12",
+        "N04"
+      ],
+      "resolution": "unresolved_material"
+    },
+    {
+      "question": "Is one replacement home acceptable in principle in this settlement context?",
+      "policy_keys": [
+        "L01",
+        "L07",
+        "N05",
+        "N04"
+      ],
+      "resolution": "resolved"
+    },
+    {
+      "question": "Are the design, living conditions and internal standards acceptable?",
+      "policy_keys": [
+        "L41",
+        "L42",
+        "L44",
+        "L45",
+        "N12"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Is access suitable and can on-plot parking, cycle and bin details work?",
+      "policy_keys": [
+        "L13",
+        "L44",
+        "N09"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Can drainage design 4555 be secured?",
+      "policy_keys": [
+        "L56",
+        "N14",
+        "N04"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Do the site's flood-assessment and locational test triggers apply?",
+      "policy_keys": [
+        "L57",
+        "N14"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Can ecology interests and enhancements be secured?",
+      "policy_keys": [
+        "L29",
+        "L30",
+        "N15"
+      ],
+      "resolution": "conditionable"
+    },
+    {
+      "question": "Can contamination and aquifer risks be managed?",
+      "policy_keys": [
+        "L55",
+        "L54",
+        "L60",
+        "N15",
+        "N04"
+      ],
+      "resolution": "unresolved_non_decisive"
+    },
+    {
+      "question": "Can the house coexist with the adjoining petrol station and road?",
+      "policy_keys": [
+        "L54",
+        "L44",
+        "N15"
+      ],
+      "resolution": "unresolved_non_decisive"
+    }
+  ],
+  "metrics": {
+    "llm_calls": 11,
+    "seconds": 238.98129773139954,
+    "cost_usd": 0.5354905000000001,
+    "input_tokens": 699439,
+    "cached_tokens": 557110
+  },
+  "evaluation": {
+    "has_reference": true,
+    "expected_decision": "approve",
+    "decision_match": 0,
+    "expected_reason_count": 8,
+    "generated_reason_count": 2,
+    "expected_condition_count": 14,
+    "generated_condition_count": 0,
+    "semantic_alignment_status": "not_run",
+    "reasons_f1": null,
+    "conditions_f1": null,
+    "reference_used_only_after_generation": true
+  }
+}
